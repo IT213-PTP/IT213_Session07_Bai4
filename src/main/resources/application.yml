@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: session07-bt4
+  ai:
+    openai:
+      api-key: ${OPENAI_API_KEY:demo-key}
+      chat:
+        options:
+          model: gpt-4o-mini
+          temperature: 0.7
+
+server:
+  port: 8084
